@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+  </head>
+  <body style="background-color: black ; color: white">
+    <h1>Welcome to home screen</h1>
+    <h1>Signup</h1>
+    <form  action="/create"  method="post">
+      <input placeholder="Email" name="email" type="text" />
+      <input placeholder="Password" name="password" type="text" />
+      <input  name="submit" type="submit">
+    </form>
+    <h1>Update Password</h1>
+    <form  action="/update"  method="post">
+      <input placeholder="Email" name="email" type="text" />
+      <input placeholder="Old Password" name="old-password" type="text" />
+      <input placeholder="New Password" name="new-password" type="text" />
+      <input  name="submit" type="submit">
+    </form>
+    <h1>Login</h1>
+    <form  action="/login"  method="post">
+      <input placeholder="Email" name="email" type="text" />
+      <input placeholder="Password" name="password" type="text" />
+      <input  name="submit" type="submit">
+    </form>
+  </body>
+</html>
